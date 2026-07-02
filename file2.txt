@@ -1,2 +1,4 @@
 this is my file 2 for the gitcourse.
 add content to the second file
+
+add another marketing message section
